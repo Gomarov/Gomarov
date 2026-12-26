@@ -9,6 +9,11 @@ iOS engineer in Limassol, Cyprus. I build native apps with Swift and SwiftUI, an
 
 The source code is private, so I wrote [case studies](https://github.com/Gomarov/ios-apps): screenshots, architecture and the trade-offs behind them.
 
+**Open source**
+
+- [AccessibilityTour](https://github.com/Gomarov/AccessibilityTour): accessibility audits of many screens in one XCUITest run, with a report for CI.
+- [eaa-mobile-kit](https://github.com/Gomarov/eaa-mobile-kit): checklist and templates for testing iOS and Android apps against EN 301 549.
+
 **Working on**
 
 - Tai Chi Flow, a video workout app with SwiftData and AVFoundation.
