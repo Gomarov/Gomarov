@@ -1,6 +1,8 @@
 # Hi, I'm Pavel
 
-iOS engineer in Limassol, Cyprus. I build native apps with Swift and SwiftUI, and I care about apps that work for everyone, including people who use VoiceOver or large text.
+Founder and product builder in Limassol, Cyprus. I take digital products from idea to launch, and I write the iOS code myself in Swift and SwiftUI. I care about apps that work for everyone, including people who use VoiceOver or large text.
+
+Before software, I spent 8 years running innovation projects in heavy industry.
 
 **On the App Store**
 
@@ -16,7 +18,7 @@ The source code is private, so I wrote [case studies](https://github.com/Gomarov
 
 **Working on**
 
-- Tai Chi Flow, a video workout app with SwiftData and AVFoundation.
+- Tai Chi Flow, a video workout app for the US market, with SwiftData and AVFoundation.
 - Everytap Quality, where I am a co-founder: accessibility audits and test automation for mobile apps.
 
 [LinkedIn](https://www.linkedin.com/in/pavel-gomarov-47376216a)
